@@ -1,0 +1,15 @@
+body {
+  margin: 0;
+}
+
+:root {
+  margin: 20px auto 50px;
+  padding: 10px;
+  max-width: 900px;
+
+  font-family: monospace;
+  line-height: 1.6;
+
+  color: rgba(255, 255, 255, 0.87);
+  background-color: #242424;
+}

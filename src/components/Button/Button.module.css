@@ -1,0 +1,31 @@
+.button {
+  margin: 20px 0 25px;
+  padding: 20px 60px;
+  background: #0b5351;
+  color: #ffffff;
+  border: none;
+  font-size: 16px;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: all 0.2s ease-in-out;
+  outline: none;
+  font-family: inherit;
+
+  @media (max-width: 768px) {
+    width: 100%;
+  }
+}
+
+.button:hover {
+  box-shadow:
+    0 2px 4px -1px #0003,
+    0 4px 5px #00000024,
+    0 1px 10px #0000001f;
+  transform: translateY(-2px);
+  background-color: #00a9a5;
+  transition: all 0.2s ease-in-out;
+}
+
+.button:focus {
+  outline: none;
+}

@@ -1,0 +1,50 @@
+.container {
+  padding: 16px;
+  color: #ffffff;
+}
+
+h1 {
+  margin: 0 0 10px 0;
+  font-size: 22px;
+}
+
+.pathwalker {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 20px;
+  align-items: start;
+}
+
+.error {
+  margin-top: 8px;
+  color: #ff4d4d;
+}
+
+.output {
+  margin-top: 8px;
+}
+
+.rules {
+  font-size: 11px;
+  order: 1;
+}
+
+textarea {
+  order: 2;
+}
+
+@media (min-width: 769px) {
+  h1 {
+    margin: 0 0 20px 0;
+    font-size: 30px;
+  }
+
+  .pathwalker {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .rules,
+  textarea {
+    order: initial;
+  }
+}
